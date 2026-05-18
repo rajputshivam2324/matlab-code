@@ -1,7 +1,0 @@
-clc
-clear
-close all
-
-t=0:0.001:1;
-A=2,f=5
-x=A*sin(2*pi)

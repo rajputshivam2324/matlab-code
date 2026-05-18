@@ -2,7 +2,7 @@
     clear
     close all
     
-    n=10
+    n=8
     N=0:n-1
     x=[1 2 3 4 5]
 
